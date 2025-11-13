@@ -1,0 +1,3 @@
+hello there this is the repo in which the software design and management course project will be implemented!
+good luck 
+it should be implemented correctly!
